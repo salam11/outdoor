@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OutdoorRadar Privacy Policy</title>
+  <meta name="description" content="OutdoorRadar 隐私协议" />
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #edf5f0;
+      --panel: rgba(255, 255, 255, 0.88);
+      --text: #173223;
+      --muted: #587063;
+      --accent: #17633a;
+      --accent-soft: rgba(23, 99, 58, 0.12);
+      --border: rgba(23, 50, 35, 0.12);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(circle at 20% 10%, rgba(23, 99, 58, 0.14), transparent 28%),
+        radial-gradient(circle at 90% 0%, rgba(23, 99, 58, 0.08), transparent 26%),
+        linear-gradient(180deg, #f8fbf9 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .shell {
+      width: min(920px, calc(100% - 32px));
+      margin: 24px auto;
+      padding: 28px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      box-shadow: 0 28px 80px rgba(21, 45, 31, 0.12);
+      backdrop-filter: blur(14px);
+    }
+    header {
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 14px 0 10px;
+      font-size: clamp(30px, 5vw, 48px);
+      line-height: 1.1;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+    }
+    section {
+      margin: 22px 0;
+      padding: 18px 20px;
+      background: rgba(255, 255, 255, 0.66);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 22px;
+    }
+    p, li {
+      color: var(--text);
+      margin: 0 0 10px;
+    }
+    ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .contact {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+    .contact-card {
+      padding: 16px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.78);
+    }
+    .label {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--muted);
+      font-size: 12px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    footer {
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      .shell { width: min(100% - 18px, 920px); padding: 20px; border-radius: 22px; }
+      section { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <span class="eyebrow">OutdoorRadar</span>
+      <h1>Privacy Policy</h1>
+      <div class="meta">Effective date: 2026-06-26</div>
+    </header>
+
+    <section>
+      <h2>Overview</h2>
+      <p>OutdoorRadar is designed to help users discover outdoor potential points on a map and open third-party navigation apps for routing.</p>
+      <p>This page explains what information may be processed when you use the app.</p>
+    </section>
+
+    <section>
+      <h2>Information We Collect</h2>
+      <p>OutdoorRadar does not require account registration and does not collect personal identity information for app usage.</p>
+      <ul>
+        <li>Device location, when the user grants location permission</li>
+        <li>Current map center and visible map range, to request nearby POIs</li>
+        <li>Selected category filters, to refine POI results</li>
+        <li>Coordinates of selected POIs, when opening reverse geocoding or navigation</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How We Use Information</h2>
+      <ul>
+        <li>Center the map on the user’s current location</li>
+        <li>Query POIs in the current visible area</li>
+        <li>Rank and filter outdoor POIs</li>
+        <li>Show reverse geocoding details for a selected POI</li>
+        <li>Open the selected destination in a navigation app</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Third-Party Services</h2>
+      <p>OutdoorRadar may send coordinate and filter data to third-party services required by the app’s functionality, including:</p>
+      <ul>
+        <li>Overpass API for POI retrieval</li>
+        <li>System and third-party navigation apps opened by the user</li>
+        <li>System geocoding services used for reverse geocoding</li>
+      </ul>
+      <p>These services are operated by third parties and are governed by their own privacy policies.</p>
+    </section>
+
+    <section>
+      <h2>Data Retention</h2>
+      <p>OutdoorRadar does not store a history of your locations or searches on our servers.</p>
+      <p>Any temporary request data is used only for the current session and is not intended to be retained beyond the function it serves.</p>
+    </section>
+
+    <section>
+      <h2>Permission Control</h2>
+      <p>Location access is optional and can be disabled in system settings. If location access is denied, map centering on the current location may not be available.</p>
+    </section>
+
+    <section>
+      <h2>Children’s Privacy</h2>
+      <p>OutdoorRadar is not directed to children under 13 and does not knowingly collect personal data from children.</p>
+    </section>
+
+    <section>
+      <h2>Changes</h2>
+      <p>We may update this policy from time to time. The latest version will be published at the privacy URL listed in the Support document.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <div class="contact">
+        <div class="contact-card">
+          <span class="label">Email</span>
+          <a href="mailto:dongjianbo80@163.com">dongjianbo80@163.com</a>
+        </div>
+        <div class="contact-card">
+          <span class="label">App</span>
+          <div>OutdoorRadar</div>
+        </div>
+        <div class="contact-card">
+          <span class="label">Policy URL</span>
+          <div><a href="./">This page</a></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Last updated: 2026-06-26
+    </footer>
+  </main>
+</body>
+</html>
